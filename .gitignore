@@ -1,0 +1,29 @@
+# Environnements virtuels Python
+.venv/
+finance_app/.venv/
+venv/
+
+# Caches Python & pytest
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Artefacts de build PyInstaller
+finance_app/build/
+finance_app/dist/
+build/
+dist/
+*.spec
+
+# Exports locaux générés (Excel & PDF)
+*.xlsx
+*.pdf
+
+# Fichiers IDE / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+PROJECT_SPEC_FINANCE.md
